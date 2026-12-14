@@ -233,14 +233,14 @@
     }
 
     function saveSettings() {
-      const wa = document.getElementById("cfgWa").value.replace(/\\D/g, "");
+      const wa = document.getElementById("cfgWa").value.replace(/\D/g, "");
       const jazz = document.getElementById("cfgJazz").value.trim();
       const title = document.getElementById("cfgTitle").value.trim();
-      if (!/^\\d{10,15}$/.test(wa)) {
+      if (!/^\d{10,15}$/.test(wa)) {
         showToast("درست واٹس ایپ نمبر درج کریں (10 سے 15 ہندسے)");
         return;
       }
-      if (!/^[\\d+() -]{7,20}$/.test(jazz)) {
+      if (!/^[\d+() -]{7,20}$/.test(jazz)) {
         showToast("درست جیز کیش نمبر درج کریں");
         return;
       }
